@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><title>Política de privacidade - Backup pessoal</title></head>
+<body>
+<h1>Política de privacidade</h1>
+<p>Este aplicativo é de uso pessoal e exclusivo do titular. Não há outros usuários.</p>
+<p>Acesso a dados do Google: o aplicativo usa somente o escopo drive.file, que permite ver e alterar apenas os arquivos e pastas criados pelo próprio aplicativo no Google Drive do titular. Nenhum outro arquivo da conta é lido.</p>
+<p>Uso: os arquivos enviados são cópias de segurança cifradas do próprio titular. O aplicativo apenas cria, lista e apaga essas cópias.</p>
+<p>Compartilhamento: nenhum dado do Google é coletado, vendido, compartilhado ou transferido a terceiros.</p>
+<p>Armazenamento: a autorização de acesso fica apenas no servidor do titular.</p>
+<p>Contato: pelo e-mail de suporte exibido na tela de autorização do aplicativo.</p>
+</body>
+</html>
